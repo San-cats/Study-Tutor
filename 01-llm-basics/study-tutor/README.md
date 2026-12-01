@@ -30,6 +30,8 @@
 
 
 ## 快速开始📦
+### 演示视频
+[v1.0 演示视频](https://github.com/San-cats/Study-Tutor/releases/download/v1.0/Study-Tutor-演示.mp4)
 ### 环境
 - `Python >=3.11`
 - `Git`
